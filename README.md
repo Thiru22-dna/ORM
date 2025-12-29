@@ -79,7 +79,9 @@ class ProductAdmin(admin.ModelAdmin):
 
 
 ## OUTPUT
-<img width="1280" height="650" alt="image" src="https://github.com/user-attachments/assets/c7e88bac-79d5-40d8-b414-cd0c7476b2af" />
+<img width="1280" height="650" alt="image" src="https://github.com/user-attachments/assets/9028a43f-81eb-42c0-bde2-2435138699f0" />
+
+
 
 
 
